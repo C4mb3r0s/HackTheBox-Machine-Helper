@@ -1,6 +1,14 @@
+<div align=center>
+
 # HTBMachines
 
+<img src="https://img.shields.io/badge/Shell-Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white"/>
+<img src="https://img.shields.io/badge/Platform-Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
+
 Script en Bash para buscar y consultar información sobre máquinas de [Hack The Box](https://www.hackthebox.com/) directamente desde la terminal.
+</div>
+
+---
 
 ## Requisitos
 
