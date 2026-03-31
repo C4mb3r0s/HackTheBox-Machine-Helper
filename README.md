@@ -11,7 +11,7 @@ Script en Bash para buscar y consultar información sobre máquinas de [Hack The
 ## Instalación
 
 ```bash
-git clone https://github.com/C4mb3r0s/HTBMachines.git
+git clone https://github.com/C4mb3r0s/HackTheBox-Machine-Helper.git
 cd HTBMachines
 chmod +x htbmachines.sh
 ```
